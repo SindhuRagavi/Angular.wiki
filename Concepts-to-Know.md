@@ -1,0 +1,16 @@
+- [ ] authguard
+- [ ] promises
+- [ ] Signals with Rxjs [toObservable(), toSignal()]
+- [ ] view encapsulation
+- [ ] bundles and modifications
+- [ ] Data optimisation
+- [ ] Standalone components
+- [ ] How is app module omitted
+- [x] models
+- [x] Signals
+- [x] observables
+- [x] services
+- [x] authinterceptor
+- [x] interceptors
+- [x] Custom pipes
+- [x] pipes - impure, pure
